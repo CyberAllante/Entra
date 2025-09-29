@@ -47,7 +47,7 @@ To create a **secure, scalable, and manageable identity infrastructure** for Pro
 |---------------------|-------|
 | **Users**           | 53    |
 | **Groups**          | 2     |
-| **Devices**         | 1     |
+| **Devices**         | 100     |
 | **Enterprise Apps** | 5     |
 | **Global Admins**   | 6     |
 
