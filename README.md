@@ -1,5 +1,5 @@
 
-# 🧭 Project Emma Remote – Entra ID Cloud Identity Deployment
+# 🧭 Project Emma – Entra ID Cloud Identity Deployment
 
 ![Dashboard Overview](./useasfirstimage.png)
 
